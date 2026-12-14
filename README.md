@@ -1,4 +1,4 @@
-### Career Switcher | Junior AI Automation Developer
+### AI Automation Developer
 
 I bridge diverse professional experience with cutting-edge AI technologies. I build intelligent automation systems to eliminate repetitive tasks and streamline workflows.
 
